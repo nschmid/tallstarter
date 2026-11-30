@@ -201,8 +201,7 @@
 {{ $slot }}
 
 @fluxScripts
-<x-livewire-alert::scripts />
-<x-livewire-alert::flash />
+@include('partials.flash-alert')
 
 </body>
 </html>

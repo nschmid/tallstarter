@@ -15,7 +15,7 @@ This Starter kit contains my starting point when developing a new Laravel projec
 - ✅ **Social Login** (Google, Facebook, Twitter/X)
 - ✅ **Localization** options
 - ✅ Separate **Dashboard for Super Admins**
-- ✅ Updated for Laravel 12.0 **and** Livewire 3.0
+- ✅ Updated for Laravel 13 **and** Livewire 4
 
 
 ### Admin dashboard view:

@@ -2,10 +2,10 @@
 
 namespace App\Livewire\Admin\Users;
 
+use App\Livewire\Concerns\Alerts;
 use App\Models\User;
 use Illuminate\Contracts\View\View;
 use Illuminate\Support\Arr;
-use Jantinnerezo\LivewireAlert\LivewireAlert;
 use Livewire\Attributes\Layout;
 use Livewire\Attributes\Validate;
 use Livewire\Component;
@@ -14,8 +14,8 @@ use Spatie\Permission\Models\Role;
 
 class EditUser extends Component
 {
+    use Alerts;
     use HandlesRedirects;
-    use LivewireAlert;
 
     public User $user;
 
